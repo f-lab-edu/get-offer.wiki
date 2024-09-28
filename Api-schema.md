@@ -1,4 +1,4 @@
-Api scheme
+Api schema
 
 1. [GET] 판매 상품 리스트 조회
     1. 판매 완료 상태 제외 모든 상품 노출
